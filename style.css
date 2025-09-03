@@ -1,0 +1,8 @@
+circle {
+  stroke: green;
+  stroke-width: 5px;
+}
+
+#pinkcircs {
+  fill: pink;
+}

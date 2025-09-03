@@ -1,0 +1,114 @@
+console.log("hello")
+VM541:1 hello
+undefined
+counter()
+ƒ () { 
+    n++; 
+    return n;  
+  }
+let my_count = counter()
+undefined
+my_count
+ƒ () { 
+    n++; 
+    return n;  
+  }
+my_count()
+1
+let my_count2 = counter()
+undefined
+my_count()
+2
+my_count()
+3
+my_count()
+4
+my_count2()
+1
+my_count2()
+2
+let a = [1,2,3,4,5]
+undefined
+a
+(5) [1, 2, 3, 4, 5]
+console.log(a)
+VM1313:1 (5) [1, 2, 3, 4, 5]
+undefined
+a[0]
+1
+console.log(a)
+VM1480:1 (5) [1, 2, 3, 4, 5]
+undefined
+console.log(my_count)
+VM1559:1 ƒ () { 
+    n++; 
+    return n;  
+  }
+undefined
+a[2]
+3
+a[100] = 200
+200
+console.log(a)
+VM1801:1 (101) [1, 2, 3, 4, 5, empty × 95, 200]
+undefined
+a[50] = "hello, world!"
+'hello, world!'
+console.log(a)
+VM1973:1 (101) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', empty × 49, 200]
+undefined
+a[51] = my_count
+ƒ () { 
+    n++; 
+    return n;  
+  }
+console.log(a)
+VM2062:1 (101) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 48, 200]
+undefined
+a["61"] = 61
+61
+console.log(a)
+VM2168:1 (101) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 9, 61, empty × 38, 200]
+undefined
+a["josh"] = 61
+61
+console.log(a)
+VM2286:1 (101) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 9, 61, empty × 38, 200, josh: 61]
+undefined
+a[101] = a
+(102) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 9, 61, empty × 38, 200, Array(102), josh: 61]
+console.log(a)
+VM2404:1 (102) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 9, 61, empty × 38, 200, Array(102), josh: 61]
+undefined
+let b = []
+undefined
+a[b] = "no way"
+'no way'
+console.log(a)
+VM2579:1 (102) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 9, 61, empty × 38, 200, Array(102), josh: 61, "": 'no way']
+undefined
+a[a] = "really?"
+'really?'
+console.log(a)
+VM2667:1 (102) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 9, 61, empty × 38, 200, Array(102), josh: 61, "": 'no way', "1,2,3,4,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,hello, world!,function() { ↵    n++; ↵    return n;  ↵  },,,,,,,,,,61,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,200,": 'really?']
+undefined
+a[undefined] = 100
+100
+console.log(a)
+VM2835:1 (102) [1, 2, 3, 4, 5, empty × 45, 'hello, world!', ƒ, empty × 9, 61, empty × 38, 200, Array(102), josh: 61, "": 'no way', "1,2,3,4,5,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,hello, world!,function() { ↵    n++; ↵    return n;  ↵  },,,,,,,,,,61,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,200,": 'really?', undefined: 100]
+undefined
+b = { "number": 100, "letter": 'a' }
+{number: 100, letter: 'a'}
+b.number
+100
+b.asdasdas
+undefined
+b["number"]
+100
+b["word"] = "hello"
+'hello'
+b[100] = 100
+100
+console.log(b)
+VM3500:1 {100: 100, number: 100, letter: 'a', word: 'hello'}
+undefined
